@@ -1,1 +1,12 @@
-
+{
+  "name": "kilt-rewards-portal",
+  "version": "1.0.0",
+  "description": "Coming soon page for KILT Rewards Portal",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "serve src"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
